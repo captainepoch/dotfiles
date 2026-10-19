@@ -6,8 +6,6 @@
 	"chat.agent.enabled": false,
 	"chat.disableAIFeatures": true,
 	"chat.detectParticipant.enabled": false,
-	"chat.instructionsFilesLocations": {},
-	"chat.promptFilesLocations": {},
 	"chat.tools.edits.autoApprove": {},
 	"chat.tools.terminal.autoApprove": {},
 	"chat.tools.terminal.enableAutoApprove": false,
@@ -29,8 +27,8 @@
 	"editor.bracketPairColorization.enabled": false,
 	"editor.comments.insertSpace": false,
 	"editor.detectIndentation": true,
-	"editor.insertSpaces": false,
-	"editor.fontFamily": "Literation Mono Nerd Font",
+	"editor.insertSpaces": true,
+	"editor.fontFamily": "Literation Mono",
 	"editor.fontLigatures": false,
 	"editor.fontSize": 13,
 	"editor.formatOnSave": false,
@@ -251,7 +249,7 @@
 	},
 	"editor.wordWrap": "wordWrapColumn",
 	"editor.wordWrapColumn": 80,
-	"extensions.autoUpdate": false,
+	"extensions.autoUpdate": "off",
 	"extensions.autoCheckUpdates": false,
 	"extensions.ignoreRecommendations": true,
 	"files.encoding": "utf8",
@@ -322,18 +320,17 @@
 	// Formaters
 	"[c]": {
 		"editor.defaultFormatter": "llvm-vs-code-extensions.vscode-clangd",
-		"editor.insertSpaces": true,
+		"editor.formatOnSave": true,
 		"editor.tabSize": 4
 	},
 	"[cpp]": {
 		"editor.defaultFormatter": "xaver.clang-format",
 		"editor.formatOnSave": true,
-		"editor.insertSpaces": true
+		"editor.tabSize": 4
 	},
 	"[css]": {
 		"editor.defaultFormatter": "esbenp.prettier-vscode",
 		"editor.suggest.insertMode": "replace",
-		"editor.insertSpaces": true,
 		"editor.tabSize": 2
 	},
 	"[git-commit]": {
@@ -344,12 +341,10 @@
 	},
 	"[html]": {
 		"editor.defaultFormatter": "vscode.html-language-features",
-		"editor.insertSpaces": true,
 		"editor.tabSize": 2
 	},
 	"[javascript]": {
 		"editor.defaultFormatter": "vscode.typescript-language-features",
-		"editor.insertSpaces": true,
 		"editor.tabSize": 2
 	},
 	"[jinja-html]": {
@@ -359,12 +354,10 @@
 	},
 	"[json]": {
 		"editor.defaultFormatter": "vscode.json-language-features",
-		"editor.insertSpaces": true,
 		"editor.tabSize": 2
 	},
 	"[jsonc]": {
 		"editor.defaultFormatter": "vscode.json-language-features",
-		"editor.insertSpaces": true,
 		"editor.tabSize": 2
 	},
 	"[markdown]": {
@@ -377,13 +370,11 @@
 	},
 	"[nix]": {
 		"editor.formatOnSave": true,
-		"editor.insertSpaces": true,
 		"editor.tabSize": 2
 	},
 	"[python]": {
 		"editor.defaultFormatter": "ms-python.autopep8",
 		"editor.formatOnSave": true,
-		"editor.insertSpaces": true
 	},
 	"sass.format.enabled": false,
 	"[scminput]": {
@@ -396,12 +387,10 @@
 	"[scss]": {
 		"editor.defaultFormatter": "vscode.css-language-features",
 		"editor.formatOnSave": true,
-		"editor.insertSpaces": true,
 		"editor.tabSize": 2
 	},
 	"[yaml]": {
 		"editor.autoIndent": "advanced",
-		"editor.insertSpaces": true,
 		"editor.tabSize": 2
 	}
 }
