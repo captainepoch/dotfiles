@@ -1,0 +1,5 @@
+# bash skips ~/.profile when this file exists, so load it here
+[[ -r ~/.profile ]] && . ~/.profile
+
+# Load interactive configuration
+[[ -r ~/.bashrc ]] && source ~/.bashrc
