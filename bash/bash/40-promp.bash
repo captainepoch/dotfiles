@@ -40,13 +40,17 @@ __status_prompt() {
   if (( LAST_STATUS )); then __arrow=$'\001\e[31m\002'; else __arrow=$'\001\e[32m\002'; fi
 }
 
+# Prompt symbol: # for root, ❯ for everyone else
+# Alternative prompt symbol: λ
+__symbol='λ'
+(( EUID == 0 )) && __symbol='#'
+
 # Run both before each prompt
 precmd_functions+=(__status_prompt __git_prompt)
 
 # Single quotes: ${__git} is expanded at display time,
 # so a branch name cannot run code
-# Alternative prompt symbol: λ
 # Single-line version:
-#PS1='\[\e[36m\]\w\[\e[0m\]${__git} ${__arrow}❯\[\e[0m\] '
+#PS1='\[\e[36m\]\w\[\e[0m\]${__git} ${__arrow}${__symbol}\[\e[0m\] '
 # Two-line version (in use)
-PS1='\[\e[36m\]\w\[\e[0m\]${__git}\n${__arrow}❯\[\e[0m\] '
+PS1='\[\e[36m\]\w\[\e[0m\]${__git}\n${__arrow}${__symbol}\[\e[0m\] '
