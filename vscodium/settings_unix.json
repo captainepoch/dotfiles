@@ -1,396 +1,562 @@
 {
-	"accessibility.signals.terminalBell": {
-		"sound": "off"
-	},
-	// Disable AI
-	"chat.agent.enabled": false,
-	"chat.disableAIFeatures": true,
-	"chat.detectParticipant.enabled": false,
-	"chat.tools.edits.autoApprove": {},
-	"chat.tools.terminal.autoApprove": {},
-	"chat.tools.terminal.enableAutoApprove": false,
-	"chat.useAgentsMdFile": false,
-	"chat.viewSessions.enabled": false,
-	"editor.inlineSuggest.enabled": false,
-	"terminal.integrated.initialHint": false,
-	// DiffEditor
-	"diffEditor.codeLens": false,
-	"diffEditor.hideUnchangedRegions.enabled": true,
-	"diffEditor.renderSideBySide": true,
-	"diffEditor.ignoreTrimWhitespace": true,
-	"diffEditor.maxComputationTime": 0,
-	"diffEditor.renderIndicators": true,
-	// Editor
-	"editor.autoClosingBrackets": "always",
-	"editor.autoClosingDelete": "auto",
-	"editor.autoClosingOvertype": "auto",
-	"editor.bracketPairColorization.enabled": false,
-	"editor.comments.insertSpace": false,
-	"editor.detectIndentation": true,
-	"editor.insertSpaces": true,
-	"editor.fontFamily": "Literation Mono",
-	"editor.fontLigatures": false,
-	"editor.fontSize": 13,
-	"editor.formatOnSave": false,
-	"editor.lineNumbers": "on",
-	"editor.matchBrackets": "always",
-	"editor.quickSuggestions": {
-		"other": "offWhenInlineCompletions",
-		"comments": "off",
-		"strings": "off"
-	},
-	"editor.renderWhitespace": "none",
-	"editor.rulers": [
-		80,
-		100
-	],
-	"editor.scrollBeyondLastLine": false,
-	"editor.suggestOnTriggerCharacters": true,
-	"editor.suggestSelection": "first",
-	"editor.tabSize": 4,
-	"editor.trimAutoWhitespace": true,
-	"editor.tokenColorCustomizations": {
-		"[Light+]": {
-			"textMateRules": [
-				{
-					"scope": [
-						"keyword.control",
-						"source.cpp keyword.operator.new",
-						"source.cpp keyword.operator.delete",
-						"keyword.other.using",
-						"keyword.other.directive.using",
-						"keyword.other.operator",
-						"entity.name.operator"
-					],
-					"settings": {
-						"foreground": "#660E7A"
-					}
-				},
-				{
-					"scope": "entity.other.attribute-name",
-					"settings": {
-						"foreground": "#a31515"
-					}
-				},
-				{
-					"scope": [
-						"meta.preprocessor",
-						"entity.name.function.preprocessor"
-					],
-					"settings": {
-						"foreground": "#000080"
-					}
-				},
-				{
-					"scope": "constant.language",
-					"settings": {
-						"foreground": "#000080"
-					}
-				},
-				{
-					"scope": "storage",
-					"settings": {
-						"foreground": "#0451a5"
-					}
-				},
-				{
-					"scope": "storage.type",
-					"settings": {
-						"foreground": "#000080"
-					}
-				},
-				{
-					"scope": [
-						"storage.modifier",
-						"keyword.operator.noexcept"
-					],
-					"settings": {
-						"foreground": "#0451a5"
-					}
-				},
-				{
-					"scope": [
-						"keyword.operator.new",
-						"keyword.operator.expression",
-						"keyword.operator.cast",
-						"keyword.operator.sizeof",
-						"keyword.operator.alignof",
-						"keyword.operator.typeid",
-						"keyword.operator.alignas",
-						"keyword.operator.instanceof",
-						"keyword.operator.logical.python",
-						"keyword.operator.wordlike"
-					],
-					"settings": {
-						"foreground": "#000080"
-					}
-				},
-				{
-					"scope": [
-						"string.comment.buffered.block.pug",
-						"string.quoted.pug",
-						"string.interpolated.pug",
-						"string.unquoted.plain.in.yaml",
-						"string.unquoted.plain.out.yaml",
-						"string.unquoted.block.yaml",
-						"string.quoted.single.yaml",
-						"string.quoted.double.xml",
-						"string.quoted.single.xml",
-						"string.unquoted.cdata.xml",
-						"string.quoted.double.html",
-						"string.quoted.single.html",
-						"string.unquoted.html",
-						"string.quoted.single.handlebars",
-						"string.quoted.double.handlebars"
-					],
-					"settings": {
-						"foreground": "#0451a5"
-					}
-				},
-				{
-					"name": "String interpolation",
-					"scope": [
-						"punctuation.definition.template-expression.begin",
-						"punctuation.definition.template-expression.end",
-						"punctuation.section.embedded"
-					],
-					"settings": {
-						"foreground": "#0451a5"
-					}
-				},
-				{
-					"scope": [
-						"support.type.vendored.property-name",
-						"support.type.property-name",
-						"variable.css",
-						"variable.scss",
-						"variable.other.less",
-						"source.coffee.embedded"
-					],
-					"settings": {
-						"foreground": "#a31515"
-					}
-				},
-				{
-					"scope": "keyword",
-					"settings": {
-						"foreground": "#0451a5"
-					}
-				},
-				{
-					"scope": "keyword.control",
-					"settings": {
-						"foreground": "#0451a5"
-					}
-				},
-				{
-					"scope": [
-						"keyword.operator.or.regexp",
-						"keyword.control.anchor.regexp"
-					],
-					"settings": {
-						"foreground": "#A31515"
-					}
-				},
-				{
-					"scope": [
-						"constant.character",
-						"constant.other.option"
-					],
-					"settings": {
-						"foreground": "#0451a5"
-					}
-				},
-				{
-					"scope": "constant.character.escape",
-					"settings": {
-						"foreground": "#a31515"
-					}
-				}
-			]
-		},
-		"textMateRules": [
-			{
-    "scope": [
-        "variable.other.constant",
-        "variable.other.enummember",
-        "support.constant.json",
-        "constant.other.json"
-    ],
-    "settings": {
-        "foreground": "#a31515"
+  "accessibility.signals.terminalBell": {
+    "sound": "off"
+  },
+  // ------------------------------------------------------------------
+  // Disable AI completely
+  // ------------------------------------------------------------------
+  // Master switches
+  "chat.disableAIFeatures": true,
+  "chat.agent.enabled": false,
+  "editor.inlineSuggest.enabled": false,
+  "github.copilot.enable": {
+    "*": false
+  },
+  "github.copilot.editor.enableCodeActions": false,
+  "github.copilot.renameSuggestions.triggerAutomatically": false,
+  "github.copilot.nextEditSuggestions.enabled": false,
+  "github.copilot.nextEditSuggestions.fixes": false,
+  "github.copilot.chat.reviewSelection.enabled": false,
+  "github.copilot.chat.codesearch.enabled": false,
+  "github.copilot.chat.agent.autoFix": false,
+  "github.copilot.chat.summarizeAgentConversationHistory.enabled": false,
+  "github.copilot.chat.localIndex.enabled": false,
+  "github.copilot.chat.searchSubagent.subagentSemanticSearchEnabled": false,
+  "github.copilot.chat.codeGeneration.useInstructionFiles": false,
+  "github.copilot.chat.organizationInstructions.enabled": false,
+  "github.copilot.chat.organizationCustomAgents.enabled": false,
+  "github.copilot.chat.setupTests.enabled": false,
+  "github.copilot.chat.otel.enabled": false,
+  "github.copilot.chat.otel.captureContent": false,
+  "github.copilot.chat.otel.captureIdentity": null,
+  "github.copilot.chat.copilotDebugCommand.enabled": false,
+  "github.copilot.chat.skillTool.enabled": false,
+  // Chat, agents and sessions
+  "chat.detectParticipant.enabled": false,
+  "chat.useAgentsMdFile": false,
+  "chat.useClaudeMdFile": false,
+  "chat.useNestedAgentsMdFiles": false,
+  "chat.viewSessions.enabled": false,
+  "chat.agentSessions.showExternal": "none",
+  "chat.agentsControl.enabled": "hidden",
+  "chat.tips.enabled": false,
+  "chat.titleBar.openInAgentsWindow.enabled": false,
+  "chat.titleBar.signIn.enabled": false,
+  "chat.newSession.defaultMode": "Ask",
+  "chat.copilot.imageGeneration.model": "off",
+  "chat.appWindowScreenshots.enabled": false,
+  "imageCarousel.chat.enabled": false,
+  "workbench.browser.enableChatTools": false,
+  "workbench.browser.sendElementsToChat.attachImages": false,
+  "chat.agentHost.browserUse.enabled": false,
+  // Approvals and permissions (never let an agent act on its own)
+  "chat.tools.terminal.enableAutoApprove": false,
+  "chat.tools.terminal.autoApprove": {},
+  "chat.tools.edits.autoApprove": {},
+  "chat.tools.urls.autoApprove": [],
+  "chat.tools.global.autoApprove": false,
+  "chat.tools.eligibleForAutoApproval": [],
+  "chat.tools.terminal.ignoreDefaultAutoApproveRules": true,
+  "chat.tools.riskAssessment.enabled": false,
+  "chat.editing.autoAcceptDelay": 0,
+  "chat.defaultConfiguration": {
+    "mode": "interactive",
+    "approvals": "manual"
+  },
+  "chat.permissions.default": "default",
+  "chat.autopilot.advanced.enabled": false,
+  // MCP, plugins and customizations discovery
+  "chat.mcp.access": false,
+  "chat.mcp.discovery.enabled": {
+    "claude-desktop": false,
+    "copilot": false,
+    "windsurf": false,
+    "cursor-global": false,
+    "cursor-workspace": false
+  },
+  "chat.mcp.apps.enabled": false,
+  "chat.mcp.serverSampling": {},
+  "chat.instructionsFilesLocations": {},
+  "chat.promptFilesLocations": {},
+  "chat.agentFilesLocations": {},
+  "chat.agentSkillsLocations": {},
+  "chat.hookFilesLocations": {},
+  "chat.includeApplyingInstructions": false,
+  "chat.includeReferencedInstructions": false,
+  "chat.useAgentSkills": false,
+  "chat.useHooks": false,
+  "chat.useClaudeHooks": false,
+  "chat.useCustomizationsInParentRepositories": false,
+  "chat.customizations.migration.enabled": false,
+  "chat.customizations.marketplace.enabled": false,
+  "chat.customizations.copilotConnectors.enabled": false,
+  "chat.plugins.enabled": false,
+  "chat.promptFilesRecommendations": [],
+  // Network, sandbox and remote agents
+  "chat.agent.networkFilter": true,
+  "chat.agent.sandbox.enabled": "on",
+  "chat.agent.sandbox.network.allowNetwork": false,
+  "chat.agent.sandbox.network.allowLocalNetwork": false,
+  "chat.agent.sandbox.allowUnsandboxedCommands": false,
+  "chat.agent.sandbox.fileSystem.allowDevToolAccess": false,
+  "chat.agent.sandbox.credentials.authenticategit": false,
+  "chat.agent.sandbox.credentials.authenticategh": false,
+  "chat.remoteAgentHostsEnabled": false,
+  "chat.agentHost.claudeAgent.enabled": false,
+  "chat.agentHost.codexAgent.enabled": false,
+  "chat.automations.enabled": false,
+  "chat.automations.cloud.enabled": false,
+  "chat.copilot.memory.local.enabled": false,
+  "chat.copilot.localModel.enabled": false,
+  "chat.copilot.localModel.useInAuto": false,
+  "chat.sessionSync.enabled": false,
+  "chat.workspaceRemoteAgentHosts": [],
+  // Voice, dictation and notebook AI
+  "agents.voice.enabled": false,
+  "agents.voice.showButton": false,
+  "agents.voice.speakResponses": false,
+  "agents.voice.agentProgress": false,
+  "agents.voice.handsFree": false,
+  "agents.voice.sessionAwareness": false,
+  "dictation.enabled": false,
+  "dictation.experimental.llmCleanup": false,
+  "notebook.experimental.generate": false,
+  // AI-flavoured search, settings and telemetry
+  "workbench.settings.showAISearchToggle": false,
+  "workbench.settings.enableNaturalLanguageSearch": false,
+  "search.searchView.semanticSearchBehavior": "manual",
+  "search.searchView.keywordSuggestions": false,
+  "git.addAICoAuthor": "off",
+  "telemetry.telemetryLevel": "off",
+  "telemetry.editStats.enabled": false,
+  "telemetry.feedback.enabled": false,
+  "editor.experimental.treeSitterTelemetry": false,
+  "workbench.enableExperiments": false,
+  "extensions.ignoreRecommendations": true,
+  "update.mode": "none",
+  // DiffEditor
+  "diffEditor.codeLens": false,
+  "diffEditor.hideUnchangedRegions.enabled": true,
+  "diffEditor.renderSideBySide": true,
+  "diffEditor.ignoreTrimWhitespace": true,
+  "diffEditor.maxComputationTime": 0,
+  "diffEditor.renderIndicators": true,
+  // Editor
+  "editor.autoClosingBrackets": "always",
+  "editor.autoClosingDelete": "auto",
+  "editor.autoClosingOvertype": "auto",
+  "editor.autoClosingQuotes": "always",
+  "editor.autoSurround": "languageDefined",
+  "editor.bracketPairColorization.enabled": false,
+  "editor.comments.insertSpace": true,
+  "editor.detectIndentation": true,
+  "editor.insertSpaces": true,
+  "editor.fontFamily": "Liberation Mono",
+  "editor.fontLigatures": false,
+  "editor.fontSize": 13,
+  "editor.formatOnSave": false,
+  "editor.lineNumbers": "on",
+  "editor.matchBrackets": "always",
+  "editor.quickSuggestions": {
+    "other": "offWhenInlineCompletions",
+    "comments": "off",
+    "strings": "off"
+  },
+  "editor.renderWhitespace": "none",
+  "editor.rulers": [
+    80,
+    100
+  ],
+  "editor.scrollBeyondLastLine": false,
+  "editor.suggestOnTriggerCharacters": true,
+  "editor.suggestSelection": "first",
+  "editor.tabSize": 4,
+  "editor.trimAutoWhitespace": true,
+  "editor.tokenColorCustomizations": {
+    "[Light+]": {
+      "textMateRules": [
+        {
+          "scope": [
+            "keyword.control",
+            "source.cpp keyword.operator.new",
+            "source.cpp keyword.operator.delete",
+            "keyword.other.using",
+            "keyword.other.directive.using",
+            "keyword.other.operator",
+            "entity.name.operator"
+          ],
+          "settings": {
+            "foreground": "#660E7A"
+          }
+        },
+        {
+          "scope": "entity.other.attribute-name",
+          "settings": {
+            "foreground": "#a31515"
+          }
+        },
+        {
+          "scope": [
+            "meta.preprocessor",
+            "entity.name.function.preprocessor"
+          ],
+          "settings": {
+            "foreground": "#000080"
+          }
+        },
+        {
+          "scope": "constant.language",
+          "settings": {
+            "foreground": "#000080"
+          }
+        },
+        {
+          "scope": "storage",
+          "settings": {
+            "foreground": "#0451a5"
+          }
+        },
+        {
+          "scope": "storage.type",
+          "settings": {
+            "foreground": "#000080"
+          }
+        },
+        {
+          "scope": [
+            "storage.modifier",
+            "keyword.operator.noexcept"
+          ],
+          "settings": {
+            "foreground": "#0451a5"
+          }
+        },
+        {
+          "scope": [
+            "keyword.operator.new",
+            "keyword.operator.expression",
+            "keyword.operator.cast",
+            "keyword.operator.sizeof",
+            "keyword.operator.alignof",
+            "keyword.operator.typeid",
+            "keyword.operator.alignas",
+            "keyword.operator.instanceof",
+            "keyword.operator.logical.python",
+            "keyword.operator.wordlike"
+          ],
+          "settings": {
+            "foreground": "#000080"
+          }
+        },
+        {
+          "scope": [
+            "string.comment.buffered.block.pug",
+            "string.quoted.pug",
+            "string.interpolated.pug",
+            "string.unquoted.plain.in.yaml",
+            "string.unquoted.plain.out.yaml",
+            "string.unquoted.block.yaml",
+            "string.quoted.single.yaml",
+            "string.quoted.double.xml",
+            "string.quoted.single.xml",
+            "string.unquoted.cdata.xml",
+            "string.quoted.double.html",
+            "string.quoted.single.html",
+            "string.unquoted.html",
+            "string.quoted.single.handlebars",
+            "string.quoted.double.handlebars"
+          ],
+          "settings": {
+            "foreground": "#0451a5"
+          }
+        },
+        {
+          "name": "String interpolation",
+          "scope": [
+            "punctuation.definition.template-expression.begin",
+            "punctuation.definition.template-expression.end",
+            "punctuation.section.embedded"
+          ],
+          "settings": {
+            "foreground": "#0451a5"
+          }
+        },
+        {
+          "scope": [
+            "support.type.vendored.property-name",
+            "support.type.property-name",
+            "variable.css",
+            "variable.scss",
+            "variable.other.less",
+            "source.coffee.embedded"
+          ],
+          "settings": {
+            "foreground": "#a31515"
+          }
+        },
+        {
+          "scope": "keyword",
+          "settings": {
+            "foreground": "#0451a5"
+          }
+        },
+        {
+          "scope": "keyword.control",
+          "settings": {
+            "foreground": "#0451a5"
+          }
+        },
+        {
+          "scope": [
+            "keyword.operator.or.regexp",
+            "keyword.control.anchor.regexp"
+          ],
+          "settings": {
+            "foreground": "#A31515"
+          }
+        },
+        {
+          "scope": [
+            "constant.character",
+            "constant.other.option"
+          ],
+          "settings": {
+            "foreground": "#0451a5"
+          }
+        },
+        {
+          "scope": "constant.character.escape",
+          "settings": {
+            "foreground": "#a31515"
+          }
+        },
+        {
+          "scope": [
+            "variable.language.special.self.python",
+            "variable.language.special.cls.python"
+          ],
+          "settings": {
+            "foreground": "#000080",
+            "fontStyle": "bold"
+          }
+        }
+      ]
+    },
+    "textMateRules": [
+      {
+        "scope": [
+          "variable.other.constant",
+          "variable.other.enummember",
+          "support.constant.json",
+          "constant.other.json"
+        ],
+        "settings": {
+          "foreground": "#a31515"
+        }
+      },
+      {
+        "scope": "keyword.control",
+        "settings": {
+          "fontStyle": "bold"
+        }
+      },
+      {
+        "scope": "storage",
+        "settings": {
+          "fontStyle": "bold"
+        }
+      },
+      {
+        "scope": "constant.language",
+        "settings": {
+          "fontStyle": "bold"
+        }
+      },
+      {
+        "scope": "support.class.builtin",
+        "settings": {
+          "fontStyle": "bold"
+        }
+      }
+    ]
+  },
+  "editor.wordWrap": "wordWrapColumn",
+  "editor.wordWrapColumn": 80,
+  "extensions.autoUpdate": "off",
+  "extensions.autoCheckUpdates": false,
+  "files.encoding": "utf8",
+  "files.eol": "\n",
+  "files.insertFinalNewline": true,
+  "files.trimFinalNewlines": true,
+  "files.trimTrailingWhitespace": true,
+  "files.autoSave": "off",
+  "git.confirmSync": false,
+  "git.openRepositoryInParentFolders": "always",
+  "problems.defaultViewMode": "table",
+  "rewrap.autoWrap.enabled": true,
+  "terminal.integrated.enableVisualBell": false,
+  "terminal.integrated.initialHint": false,
+  "window.openFilesInNewWindow": "off",
+  "window.newWindowProfile": "Default",
+  "window.restoreWindows": "none",
+  "window.title": "${rootPath}",
+  "workbench.browser.dataStorage": "ephemeral",
+  "workbench.colorCustomizations": {
+    "statusBar.background": "#395A7F",
+    "statusBar.foreground": "#FFFFFF",
+    "statusBar.noFolderBackground": "#395A7F",
+    "statusBar.debuggingBackground": "#395A7F",
+    "statusBar.inactiveBackground": "#395A7F",
+    "statusBar.inactiveForeground": "#FFFFFF",
+    "titleBar.activeBackground": "#395A7F",
+    "titleBar.activeForeground": "#FFFFFF",
+    "titleBar.inactiveBackground": "#395A7F",
+    "titleBar.inactiveForeground": "#FFFFFF",
+    "sideBar.border": "#395A7F"
+  },
+  "workbench.colorTheme": "Light+",
+  "workbench.editor.empty.hint": "hidden",
+  "workbench.editor.enablePreview": false,
+  "workbench.editor.revealIfOpen": true,
+  "workbench.experimental.modernUI": true,
+  "workbench.layoutControl.enabled": false,
+  "workbench.localHistory.enabled": false,
+  "workbench.preferredDarkColorTheme": "Dark+",
+  "workbench.preferredLightColorTheme": "Light+",
+  "workbench.startupEditor": "none",
+  // HTML
+  "html.autoClosingTags": true,
+  "html.completion.attributeDefaultValue": "doublequotes",
+  "html.format.contentUnformatted": "pre",
+  "html.format.wrapAttributes": "force-aligned",
+  "html.suggest.html5": true,
+  "html.validate.scripts": true,
+  "html.validate.styles": true,
+  // Go
+  "gopls": {
+    "ui.completion.usePlaceholders": true,
+    "ui.semanticTokens": true
+  },
+  "go.formatTool": "gofmt",
+  "go.lintTool": "golint",
+  "go.useLanguageServer": true,
+  // Python
+  "autopep8.importStrategy": "fromEnvironment",
+  "flake8.args": [
+    "--jobs=2",
+    "--ignore=ANN201",
+    "--verbose"
+  ],
+  "flake8.importStrategy": "fromEnvironment",
+  "python.languageServer": "Jedi",
+  "python.venvFolders": [
+    "~/Projects/PyVenv",
+    "~/.local/share/virtualenvs"
+  ],
+  "python.venvPath": "${workspaceFolderBasename}",
+  // C/C++ and CMake
+  "C_Cpp.intelliSenseEngine": "disabled",
+  "clangd.arguments": [
+    "-header-insertion=never"
+  ],
+  "cmake.automaticReconfigure": false,
+  "cmake.configureOnEdit": false,
+  "cmake.configureOnOpen": false,
+  // Other
+  "breadcrumbs.enabled": false,
+  "explorer.confirmDelete": false,
+  "explorer.confirmDragAndDrop": false,
+  "npm.fetchOnlinePackageInfo": false,
+  "security.workspace.trust.enabled": false,
+  "security.workspace.trust.untrustedFiles": "open",
+  // Formatters
+  "[c]": {
+    "editor.defaultFormatter": "llvm-vs-code-extensions.vscode-clangd",
+    "editor.formatOnSave": true,
+    "editor.tabSize": 4,
+    "editor.wordWrap": "off"
+  },
+  "[cpp]": {
+    "editor.defaultFormatter": "xaver.clang-format",
+    "editor.formatOnSave": true,
+    "editor.tabSize": 4,
+    "editor.wordWrap": "off"
+  },
+  "[css]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.suggest.insertMode": "replace",
+    "editor.tabSize": 2
+  },
+  "[dockerfile]": {
+    "editor.wordWrap": "off",
+    "rewrap.autoWrap.enabled": false
+  },
+  "[git-commit]": {
+    "editor.rulers": [
+      50,
+      72
+    ]
+  },
+  "[html]": {
+    "editor.defaultFormatter": "vscode.html-language-features",
+    "editor.tabSize": 2
+  },
+  "[javascript]": {
+    "editor.defaultFormatter": "vscode.typescript-language-features",
+    "editor.tabSize": 2
+  },
+  "[jinja-html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.tabSize": 2
+  },
+  "[json]": {
+    "editor.defaultFormatter": "vscode.json-language-features",
+    "editor.tabSize": 2
+  },
+  "[jsonc]": {
+    "editor.defaultFormatter": "vscode.json-language-features",
+    "editor.tabSize": 2
+  },
+  "[markdown]": {
+    "editor.formatOnSave": true,
+    "editor.quickSuggestions": {
+      "comments": "off",
+      "strings": "off",
+      "other": "off"
     }
-},
-			{
-				"scope": "keyword.control",
-				"settings": {
-					"fontStyle": "bold"
-				}
-			},
-			{
-				"scope": "storage",
-				"settings": {
-					"fontStyle": "bold"
-				}
-			},
-			{
-				"scope": "constant.language",
-				"settings": {
-					"fontStyle": "bold"
-				}
-			},
-			{
-				"scope": "support.class.builtin",
-				"settings": {
-					"fontStyle": "bold"
-				}
-			}
-		],
-	},
-	"editor.wordWrap": "wordWrapColumn",
-	"editor.wordWrapColumn": 80,
-	"extensions.autoUpdate": "off",
-	"extensions.autoCheckUpdates": false,
-	"extensions.ignoreRecommendations": true,
-	"files.encoding": "utf8",
-	"files.eol": "\n",
-	"files.insertFinalNewline": true,
-	"files.trimFinalNewlines": true,
-	"files.trimTrailingWhitespace": true,
-	"git.confirmSync": false,
-	"git.openRepositoryInParentFolders": "always",
-	// Copilot
-	"problems.defaultViewMode": "table",
-	"rewrap.autoWrap.enabled": true,
-	"terminal.integrated.enableVisualBell": false,
-	"window.newWindowProfile": "Default",
-	"window.restoreWindows": "none",
-	"window.title": "${rootPath}",
-	"workbench.browser.dataStorage": "ephemeral",
-	"workbench.colorTheme": "Light+",
-	"workbench.editor.empty.hint": "hidden",
-	"workbench.editor.enablePreview": false,
-	"workbench.enableExperiments": false,
-	"workbench.layoutControl.enabled": false,
-	"workbench.localHistory.enabled": false,
-	"workbench.preferredDarkColorTheme": "Dark+",
-	"workbench.preferredLightColorTheme": "Light+",
-	"workbench.settings.enableNaturalLanguageSearch": false,
-	"workbench.startupEditor": "none",
-	// HTML
-	"html.autoClosingTags": true,
-	"html.completion.attributeDefaultValue": "doublequotes",
-	"html.format.contentUnformatted": "pre",
-	"html.format.wrapAttributes": "force-aligned",
-	"html.suggest.html5": true,
-	"html.validate.scripts": true,
-	"html.validate.styles": true,
-	// Go
-	"gopls": {
-		"ui.completion.usePlaceholders": true,
-		"ui.semanticTokens": true
-	},
-	"go.formatTool": "gofmt",
-	"go.lintTool": "golint",
-	"go.useLanguageServer": true,
-	// Python
-	"autopep8.importStrategy": "fromEnvironment",
-	"flake8.args": [
-		"--jobs=2",
-		"--ignore=ANN201",
-		"--verbose"
-	],
-	"flake8.importStrategy": "fromEnvironment",
-	"python.languageServer": "Jedi",
-	"python.venvFolders": [
-		"~/Projects/PyVenv",
-		"~/.local/share/virtualenvs"
-	],
-	"python.venvPath": "${workspaceFolderBasename}",
-	// Other
-	"breadcrumbs.enabled": false,
-	"editor.experimental.treeSitterTelemetry": false,
-	"explorer.confirmDelete": false,
-	"explorer.confirmDragAndDrop": false,
-	"npm.fetchOnlinePackageInfo": false,
-	"security.workspace.trust.enabled": false,
-	"security.workspace.trust.untrustedFiles": "open",
-	"telemetry.telemetryLevel": "off",
-	"update.mode": "none",
-	// Formaters
-	"[c]": {
-		"editor.defaultFormatter": "llvm-vs-code-extensions.vscode-clangd",
-		"editor.formatOnSave": true,
-		"editor.tabSize": 4
-	},
-	"[cpp]": {
-		"editor.defaultFormatter": "xaver.clang-format",
-		"editor.formatOnSave": true,
-		"editor.tabSize": 4
-	},
-	"[css]": {
-		"editor.defaultFormatter": "esbenp.prettier-vscode",
-		"editor.suggest.insertMode": "replace",
-		"editor.tabSize": 2
-	},
-	"[git-commit]": {
-		"editor.rulers": [
-			50,
-			72
-		]
-	},
-	"[html]": {
-		"editor.defaultFormatter": "vscode.html-language-features",
-		"editor.tabSize": 2
-	},
-	"[javascript]": {
-		"editor.defaultFormatter": "vscode.typescript-language-features",
-		"editor.tabSize": 2
-	},
-	"[jinja-html]": {
-		"editor.defaultFormatter": "esbenp.prettier-vscode",
-		"editor.insertSpaces": true,
-		"editor.tabSize": 2
-	},
-	"[json]": {
-		"editor.defaultFormatter": "vscode.json-language-features",
-		"editor.tabSize": 2
-	},
-	"[jsonc]": {
-		"editor.defaultFormatter": "vscode.json-language-features",
-		"editor.tabSize": 2
-	},
-	"[markdown]": {
-		"editor.formatOnSave": true,
-		"editor.quickSuggestions": {
-			"comments": "off",
-			"strings": "off",
-			"other": "off"
-		}
-	},
-	"[nix]": {
-		"editor.formatOnSave": true,
-		"editor.tabSize": 2
-	},
-	"[python]": {
-		"editor.defaultFormatter": "ms-python.autopep8",
-		"editor.formatOnSave": true,
-	},
-	"sass.format.enabled": false,
-	"[scminput]": {
-		"editor.rulers": [
-			50,
-			72
-		],
-		"editor.wordWrap": "off"
-	},
-	"[scss]": {
-		"editor.defaultFormatter": "vscode.css-language-features",
-		"editor.formatOnSave": true,
-		"editor.tabSize": 2
-	},
-	"[yaml]": {
-		"editor.autoIndent": "advanced",
-		"editor.tabSize": 2
-	}
+  },
+  "[nix]": {
+    "editor.formatOnSave": true,
+    "editor.tabSize": 2
+  },
+  "[python]": {
+    "editor.defaultFormatter": "ms-python.autopep8",
+    "editor.formatOnSave": true,
+    "editor.insertSpaces": true
+  },
+  "[shellscript]": {
+    "editor.defaultColorDecorators": "never",
+    "editor.detectIndentation": true,
+    "editor.formatOnSave": true,
+    "editor.tabSize": 2,
+    "editor.wordWrap": "off"
+  },
+  "sass.format.enabled": false,
+  "[scminput]": {
+    "editor.rulers": [
+      50,
+      72
+    ],
+    "editor.wordWrap": "off"
+  },
+  "[scss]": {
+    "editor.defaultFormatter": "vscode.css-language-features",
+    "editor.formatOnSave": true,
+    "editor.tabSize": 2
+  },
+  "[yaml]": {
+    "editor.autoIndent": "advanced",
+    "editor.tabSize": 2,
+    "editor.wordWrap": "off"
+  }
 }
